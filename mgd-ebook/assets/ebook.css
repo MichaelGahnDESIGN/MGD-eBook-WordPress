@@ -1,15 +1,15 @@
 /* MGD eBook - Cover, Buecherregal, Vorschau-Fenster + Leseprobe */
-/* Farben per CSS-Variable ueberschreibbar, z. B. .mgd-ebook { --mgd-ebook-accent: #2a5b4f; } */
+/* Farben per CSS-Variable ueberschreibbar, z. B. .mgd-ebook { --mgd-ebook-accent: #c62434; } */
 .mgd-ebook,
 .mgd-ebook-regal {
-  --mgd-ebook-ink: #1e2624;
+  --mgd-ebook-ink: #1c1c1c;
   --mgd-ebook-paper: #ffffff;
-  --mgd-ebook-sheet: #fbf8f2;
+  --mgd-ebook-sheet: #f8f8f8;
   --mgd-ebook-accent: #b51f2a;
   --mgd-ebook-accent-ink: #ffffff;
-  --mgd-ebook-muted: #5d6a66;
-  --mgd-ebook-line: rgba(30, 38, 36, .12);
-  --mgd-ebook-shelf: #d9cfc0;
+  --mgd-ebook-muted: #606060;
+  --mgd-ebook-line: rgba(0, 0, 0, .12);
+  --mgd-ebook-shelf: #d4d4d4;
   --mgd-ebook-radius: 4px;
 }
 .mgd-ebook {
@@ -78,13 +78,13 @@
   text-align: center;
   background:
     radial-gradient(circle at 30% 20%, rgba(255, 255, 255, .12), transparent 55%),
-    linear-gradient(160deg, #24453c, #142723);
-  color: #f4ead2;
+    linear-gradient(160deg, #2b2b2b, #0f0f0f);
+  color: #ffffff;
   font: 700 1.05rem/1.3 Georgia, "Times New Roman", serif;
   letter-spacing: .01em;
   overflow-wrap: anywhere;
 }
-.mgd-ebook__placeholder span { padding: .6em 0; border-top: 1px solid rgba(244, 234, 210, .5); border-bottom: 1px solid rgba(244, 234, 210, .5); }
+.mgd-ebook__placeholder span { padding: .6em 0; border-top: 1px solid rgba(255, 255, 255, .5); border-bottom: 1px solid rgba(255, 255, 255, .5); }
 
 .mgd-ebook__caption { margin: .9em 0 0; line-height: 1.35; }
 .mgd-ebook__caption strong { display: block; font-weight: 650; }
@@ -137,7 +137,7 @@
   overscroll-behavior: contain;
 }
 .mgd-ebook__dialog[open] { animation: mgd-ebook-in .32s cubic-bezier(.2, .8, .2, 1); }
-.mgd-ebook__dialog::backdrop { background: rgba(14, 22, 20, .62); backdrop-filter: blur(4px); }
+.mgd-ebook__dialog::backdrop { background: rgba(10, 10, 10, .62); backdrop-filter: blur(4px); }
 @keyframes mgd-ebook-in { from { opacity: 0; transform: translateY(14px) scale(.97); } to { opacity: 1; transform: none; } }
 
 .mgd-ebook__close {
@@ -252,7 +252,7 @@
   max-width: 64ch;
   margin: 18px auto 0;
   padding: 34px 40px 44px;
-  background: #fffdf9;
+  background: #ffffff;
   border-radius: 3px;
   box-shadow: 0 1px 2px rgba(0, 0, 0, .06), 0 10px 24px -14px rgba(0, 0, 0, .25);
   font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
@@ -269,7 +269,7 @@
 /* Hintergrund nicht scrollen wenn Fenster offen */
 body.mgd-ebook-lock { overflow: hidden; }
 
-.mgd-ebook-hint { padding: .6em .9em; border-left: 4px solid #d6b36b; background: #fbf6e8; }
+.mgd-ebook-hint { padding: .6em .9em; border: 1px solid #e0a800; background: #fff8e1; color: #1c1c1c; }
 
 @media (max-width: 640px) {
   .mgd-ebook__panel { grid-template-columns: 1fr; gap: 22px; padding: 30px 20px 24px; }

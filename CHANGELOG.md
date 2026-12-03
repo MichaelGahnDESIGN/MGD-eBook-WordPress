@@ -1,5 +1,11 @@
 # Änderungen
 
+## Unveröffentlicht
+
+- Neue Farben: nur noch Schwarz, Weiß und Rot (Verwaltung, Buchfenster, Symbole). Grün, Gold und Beige sind weg.
+- Hinweiskästen sind gelb mit Rahmen rundum.
+- Knöpfe in der eBook-Verwaltung sind rot statt blau.
+
 ## [2.5.1] - 2026-12-03
 
 - Eigene Primärfarbe aus MGD Tools jetzt auch auf Knöpfen, Schildern und Links, im Dunkel-Modus automatisch gut lesbar.
