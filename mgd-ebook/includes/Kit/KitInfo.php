@@ -7,5 +7,5 @@ namespace Mgd\Ebook\Kit;
 // Stand vom Baukasten (= Plattform-Version beim Bau). MGD Tools: neuester Stand besitzt das Menü
 final class KitInfo
 {
-    public const VERSION = '1.20.2';
+    public const VERSION = '1.21.6';
 }
