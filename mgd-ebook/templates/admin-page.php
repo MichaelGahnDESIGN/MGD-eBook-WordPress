@@ -7,17 +7,9 @@ defined( 'ABSPATH' ) || exit;
 $total_pages = (int) $query->max_num_pages;
 $total = (int) $query->found_posts;
 ?>
-<div class="wrap mgd-ebook-admin">
-    <header class="mgd-ebook-admin__hero">
-        <div>
-            <p class="mgd-ebook-admin__eyebrow"><span>MGD</span> eBook</p>
-            <h1>Deine eBooks</h1>
-            <p>EPUB hochladen, Link kopieren oder Shortcode einfügen. Fertig.</p>
-        </div>
-        <p class="mgd-ebook-admin__count"><strong><?php echo (int) $total; ?></strong> <?php echo 1 === $total ? 'eBook' : 'eBooks'; ?></p>
-    </header>
-    <?php // WordPress schiebt Meldungen sonst in den dunklen Kopf (unlesbar) - hier ist die offizielle Stelle ?>
-    <hr class="wp-header-end">
+<div class="mgd-ebook-admin">
+    <?php // Seitenkopf kommt jetzt aus dem Baukasten, hier nur die Anzahl ?>
+    <p class="mgd-ebook-admin__count"><strong><?php echo (int) $total; ?></strong> <?php echo 1 === $total ? 'eBook' : 'eBooks'; ?> · EPUB hochladen, Link kopieren oder Shortcode einfügen. Fertig.</p>
 
     <?php foreach ( $messages as $message ) : ?>
         <div class="notice notice-<?php echo esc_attr( $message[0] ); ?> is-dismissible"><p><?php echo esc_html( $message[1] ); ?></p></div>

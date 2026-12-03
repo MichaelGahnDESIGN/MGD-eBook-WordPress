@@ -175,6 +175,10 @@ In der Liste auf **Löschen** klicken und die Rückfrage bestätigen. Die Datei 
 
 ## Weitere Plugins
 
+## Hell oder Dunkel
+
+Oben rechts auf der Seite **MGD Tools → eBook** gibt es drei Knöpfe: **Automatisch**, **Hell** und **Dunkel**. Klicke einfach auf den, der dir gefällt.
+
 ## Plugins an- und ausschalten, Lizenz ansehen
 
 Unter **MGD Tools → Übersicht und Updates** siehst du alle MGD-Plugins auf deiner Seite.
