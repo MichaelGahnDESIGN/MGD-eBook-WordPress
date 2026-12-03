@@ -2,7 +2,7 @@
 
 ## [2.5.2] - 2026-12-03
 
-- Einheitlicher MGD-Seitenkopf mit Hell/Dunkel, auch die eBook-Verwaltung und das Cover-Fenster (Baukasten 1.22.0).
+- Einheitlicher MGD-Seitenkopf mit Hell/Dunkel, auch die eBook-Verwaltung und das Cover-Fenster (Baukasten 1.22.1).
 - Neue Farben: nur noch Schwarz, Weiß und Rot (Verwaltung, Buchfenster, Symbole). Grün, Gold und Beige sind weg.
 - Hinweiskästen sind gelb mit Rahmen rundum.
 - Knöpfe in der eBook-Verwaltung sind rot statt blau.
