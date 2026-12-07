@@ -99,7 +99,17 @@ final class Tools
             'install' => ($e['install'] ?? null) instanceof \Closure ? $e['install'] : null,
             'license' => ($e['license'] ?? false) === true,
             'pro' => $pro,
+            // Pro läuft über eigene Lizenzseite im Plugin (Themes)
+            'ownPro' => ($e['ownPro'] ?? false) === true,
         ];
+    }
+
+    /** @return list<string> aktive Plugins mit eigener Lizenzseite, ältere Kits melden das nicht */
+    public static function ownProNames(): array
+    {
+        $own = array_filter(self::entries(), static fn (array $e): bool => ($e['ownPro'] ?? false) === true && ($e['pro'] ?? []) === []);
+
+        return array_values(array_map(static fn (array $e): string => (string) $e['name'], $own));
     }
 
     /** @return array<string,array<string,mixed>> gültige Einträge, sortiert nach Name */
@@ -199,13 +209,28 @@ final class Tools
         return array_values($items);
     }
 
+    // Mischbetrieb: alte Kits (<=1.22.4) setzen das Flag auf true, neuere auf ihre Version > neuestes Kit druckt nochmal (später = gewinnt)
     public static function accentCss(): void
     {
-        if (!empty($GLOBALS[self::ACCENT_FLAG]) || !function_exists('current_user_can') || !\current_user_can('manage_options')) {
+        if (!function_exists('current_user_can') || !\current_user_can('manage_options')) {
             return;
         }
-        $GLOBALS[self::ACCENT_FLAG] = true;
-        echo '<style id="mgd-tools-accent">' . \Mgd\Ebook\Kit\Ui\Accent::css(ToolsSettings::accent()) . '</style>';
+        $done = $GLOBALS[self::ACCENT_FLAG] ?? null;
+        if (!self::accentNeeded($done)) {
+            return;
+        }
+        $GLOBALS[self::ACCENT_FLAG] = KitInfo::VERSION;
+        $id = empty($done) ? 'mgd-tools-accent' : 'mgd-tools-accent-neu';
+        echo '<style id="' . $id . '">' . \Mgd\Ebook\Kit\Ui\Accent::css(ToolsSettings::accent()) . '</style>';
+    }
+
+    public static function accentNeeded(mixed $done): bool
+    {
+        if (empty($done)) {
+            return true;
+        }
+        // true = altes Kit ohne Version
+        return !is_string($done) || version_compare($done, KitInfo::VERSION, '<');
     }
 
     public static function shortName(string $name): string

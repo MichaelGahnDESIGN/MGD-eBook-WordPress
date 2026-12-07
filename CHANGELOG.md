@@ -1,5 +1,9 @@
 # Änderungen
 
+## [2.5.3] - 2026-12-07
+
+- Neuer Baukasten 1.22.6: Farben, Hell/Dunkel und Knöpfe wie in den anderen MGD-Plugins.
+
 ## [2.5.2] - 2026-12-03
 
 - Einheitlicher MGD-Seitenkopf mit Hell/Dunkel, auch die eBook-Verwaltung und das Cover-Fenster (Baukasten 1.22.1).
