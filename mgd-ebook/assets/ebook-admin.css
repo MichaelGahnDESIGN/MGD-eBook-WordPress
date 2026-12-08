@@ -81,7 +81,11 @@
 @media (max-width: 600px) {
   /* Karten dürfen am Handy schmaler werden, sonst schiebt die Seite quer */
   .mgd-ebook-admin__grid { grid-template-columns: minmax(0, 1fr); }
-  .mgd-ebook-admin__card, .mgd-ebook-admin__card-head > * { min-width: 0; overflow-wrap: anywhere; }
+  .mgd-ebook-admin__card, .mgd-ebook-admin__card-head > * { min-width: 0; }
+  .mgd-ebook-admin__card-head > * { overflow-wrap: anywhere; }  /* nur Titel-Block, sonst brechen Knöpfe */
+  .mgd-ebook-admin__actions { flex-wrap: wrap; gap: 8px; }
+  .mgd-ebook-admin__actions * { white-space: nowrap; }
+  .mgd-ebook-admin__sale { min-inline-size: 0; } /* Verkauf-Kasten */
 }
 
 /* Link-Knopf auf der Karte */
