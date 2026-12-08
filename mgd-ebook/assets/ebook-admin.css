@@ -24,7 +24,7 @@
 /* Schritte */
 .mgd-ebook-admin__heading,
 .mgd-ebook-admin__panel h2 { display: flex; align-items: center; gap: 10px; margin: 28px 0 12px; padding: 0; font-size: 18px; }
-.mgd-ebook-admin__step { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 14px; font-weight: 700; }
+.mgd-ebook-admin__step { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-size: 14px; font-weight: 700; }
 .mgd-ebook-admin__panel { margin-top: 8px; }
 
 /* Dropzone */

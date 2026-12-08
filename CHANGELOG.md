@@ -1,5 +1,9 @@
 # Änderungen
 
+## [2.5.4] - 2026-12-08
+
+- Schritt-Nummern im dunklen Modus lesbar, Lizenz-Tabelle am Handy lesbar (Baukasten 1.22.8).
+
 ## [2.5.3] - 2026-12-07
 
 - Neuer Baukasten 1.22.6: Farben, Hell/Dunkel und Knöpfe wie in den anderen MGD-Plugins.

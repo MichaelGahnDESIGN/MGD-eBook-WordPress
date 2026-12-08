@@ -46,9 +46,14 @@ final class LicenseStatusCard
         $copy = $hasToken ? '<p class="mgd-tools-keycopy"><button type="button" class="button" data-mgd-keycopy data-nonce="' . Text::e($nonce) . '">' . Text::e(ToolsTexts::KEY_COPY) . '</button>'
             . ' <span class="mgd-tools-note" role="status" aria-live="polite" data-mgd-keycopy-msg></span></p>' : '';
 
+        // Pro buchen - nur wenn irgendwo Pro noch zu ist
+        $open = $allPro !== [] && array_diff(array_keys($allPro), $state['valid'] ? $state['entitlements'] : []) !== [];
+        $buy = $open ? '<p class="mgd-tools-buy"><a class="button mgd-ui-btn mgd-ui-btn--primary" href="' . Text::e(\Mgd\Ebook\Kit\Account\Account::BASE . '/app/kaufen') . '" target="_blank" rel="noopener noreferrer">'
+            . Text::e(\Mgd\Ebook\Kit\License\LicenseCardTexts::BUY) . '</a> <span class="mgd-tools-note">' . Text::e(\Mgd\Ebook\Kit\License\LicenseCardTexts::BUY_HINT) . '</span></p>' : '';
+
         return '<section class="mgd-kit-section" aria-labelledby="mgd-tools-h-licstate"><h2 id="mgd-tools-h-licstate">' . Text::e(ToolsTexts::LIC_CARD) . '</h2>'
-            . '<table class="mgd-tools-table mgd-tools-licstate"><tbody>' . $rows . '</tbody></table>' . $copy
-            . ($per !== '' ? '<h3>' . Text::e(ToolsTexts::LIC_PER_PLUGIN) . '</h3><table class="mgd-tools-table"><tbody>' . $per . '</tbody></table>' : '')
+            . '<table class="mgd-tools-table mgd-tools-licstate"><tbody>' . $rows . '</tbody></table>' . $copy . $buy
+            . ($per !== '' ? '<h3>' . Text::e(ToolsTexts::LIC_PER_PLUGIN) . '</h3><table class="mgd-tools-table mgd-tools-per"><tbody>' . $per . '</tbody></table>' : '')
             . '</section>' . self::script();
     }
 
