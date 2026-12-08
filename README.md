@@ -22,7 +22,7 @@ WordPress erlaubt normalerweise keine EPUB-Dateien. Dieses Plugin ändert das:
 
 ## Installieren (Schritt für Schritt)
 
-1. Lade die neueste ZIP-Datei herunter: [Releases](https://github.com/MichaelGahnDESIGN/MGD-eBook-WordPress/releases). Die Datei heißt `mgd-ebook-2.1.1.zip` (die Zahl ändert sich).
+1. Lade die neueste ZIP-Datei herunter: [Releases](https://github.com/MichaelGahnDESIGN/MGD-eBook-WordPress/releases). Die Datei heißt zum Beispiel `mgd-ebook-2.5.5.zip` (die Zahl ändert sich mit jeder Version).
 2. Öffne in WordPress: **Plugins → Installieren → Plugin hochladen**.
 3. Wähle die ZIP-Datei aus und klicke auf **Jetzt installieren**.
 4. Klicke auf **Plugin aktivieren**.
@@ -93,10 +93,10 @@ Die Vorschau im Builder zeigt sofort das echte Cover. Klicks auf das Cover öffn
 
 ### Farbe anpassen
 
-Die Knöpfe sind ab Werk dunkelrot. Eine andere Farbe geht mit einer Zeile CSS (zum Beispiel in Divi unter Theme-Optionen → Benutzerdefiniertes CSS):
+Die Knöpfe sind ab Werk dunkelrot. Eine andere Farbe (im Beispiel fast Schwarz) geht mit einer Zeile CSS (zum Beispiel in Divi unter Theme-Optionen → Benutzerdefiniertes CSS):
 
 ```css
-.mgd-ebook, .mgd-ebook-regal { --mgd-ebook-accent: #2a5b4f; }
+.mgd-ebook, .mgd-ebook-regal { --mgd-ebook-accent: #1c1c1c; }
 ```
 
 ### Bücherregal (mehrere Bücher nebeneinander)
@@ -159,7 +159,7 @@ Links, Shortcode, Zähler und deine Angaben bleiben gleich. Das Cover wird aus d
 
 ### Wenn kein Cover in der Datei steckt
 
-Dann zeigt das Plugin eine dunkelgrüne Karte mit dem Buchtitel. Du kannst jederzeit ein eigenes Cover festlegen (siehe oben). Alles andere funktioniert gleich.
+Dann zeigt das Plugin eine dunkle Karte mit dem Buchtitel. Du kannst jederzeit ein eigenes Cover festlegen (siehe oben). Alles andere funktioniert gleich.
 
 ### Löschen
 
@@ -173,8 +173,6 @@ In der Liste auf **Löschen** klicken und die Rückfrage bestätigen. Die Datei 
 - Für Updates und die Liste „Weitere Plugins“ fragt WordPress bei theme.michael-gahn.de und GitHub an. Dabei sehen die Server die Adresse (IP) deines Servers.
 - Beim Löschen des Plugins wird nur der Melde-Status entfernt. Deine eBooks bleiben in der Mediathek.
 
-## Weitere Plugins
-
 ## Hell oder Dunkel
 
 Oben rechts auf der Seite **MGD Tools → eBook** gibt es drei Knöpfe: **Automatisch**, **Hell** und **Dunkel**. Klicke einfach auf den, der dir gefällt.
@@ -185,6 +183,18 @@ Unter **MGD Tools → Übersicht und Updates** siehst du alle MGD-Plugins auf de
 - Bei jedem Plugin gibt es einen Schalter zum **Aktivieren** und **Deaktivieren**. Du musst dafür nicht in die normale Plugin-Liste.
 - Daneben steht die **Lizenz**: Free oder Pro, und ob sie gültig ist.
 - MGD eBook ist kostenlos, hier steht also „Free“.
+
+## Konto verbinden (freiwillig)
+
+Du kannst deine Website mit deinem Konto auf theme.michael-gahn.de verbinden. Dann siehst du Updates und Lizenzen an einem Ort.
+
+1. Öffne **MGD Tools → Übersicht und Updates**.
+2. In der Karte **Konto** auf den Knopf zum Verbinden klicken. Es öffnet sich ein neuer Tab.
+3. Dort anmelden und die Verbindung bestätigen.
+
+Den Knopf gibt es erst, wenn „Installation melden“ eingeschaltet ist und sich die Website einmal gemeldet hat. Trennen kannst du die Verbindung in derselben Karte.
+
+## Weitere Plugins
 
 Unter **MGD Tools → Weitere Plugins** zeigt das Plugin andere MGD-Plugins als Karten (Pluginempfehlung), mit Bildern, Kategorien, Suche und Filtern. Mit **Details** siehst du mehr. Mit **Installieren** wird ein kostenloses Plugin installiert, aber **nie automatisch aktiviert**. Den Knopf sehen nur Administratoren.
 
@@ -222,10 +232,6 @@ Weitere Dokumente:
 - [Neue Version veröffentlichen](docs/RELEASE.md)
 - [Sicherheit](SECURITY.md)
 - [Änderungen](CHANGELOG.md)
-
-## Was später dazukommen soll
-
-Dieses Plugin ist der Startpunkt. Weitere Funktionen sind geplant, zum Beispiel eine Leseprobe im Vorschau-Fenster. Die Struktur ist dafür vorbereitet.
 
 <!-- MGD-RELATED:START -->
 ## Skill-Empfehlungen

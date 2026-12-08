@@ -11,7 +11,7 @@
 | `includes/class-mgd-ebook-renderer.php` | Shortcode `[mgd_ebook]` |
 | `templates/` | HTML für Backend-Seite und Shortcode |
 | `assets/` | CSS und JavaScript |
-| `includes/Kit/` | Baukasten 1.15.0: Updates, Installation melden, MGD Tools (Menü, Übersicht, Weitere Plugins, Lizenz, Farbwähler). Erzeugt mit `php bin/build-plugin-kit.php mgd-ebook --platform=wordpress --namespace='Mgd\Ebook\Kit' --dir=includes/Kit` aus MichaThemeV5-Pro, **nicht von Hand ändern** |
+| `includes/Kit/` | Baukasten (Version steht in `includes/Kit/KitInfo.php`): Updates, Installation melden, MGD Tools (Menü, Übersicht, Weitere Plugins, Lizenz, Farbwähler). Erzeugt mit `php bin/build-plugin-kit.php mgd-ebook --platform=wordpress --namespace='Mgd\Ebook\Kit' --dir=includes/Kit` aus MichaThemeV5-Pro, **nicht von Hand ändern** |
 | `divi/` | Divi-5-Module „MGD eBook“ und „MGD Bücherregal“: `module.json` (PHP + JS gemeinsam), `class-mgd-ebook-divi.php` (Anmeldung, Vorschau-Schnittstelle, Ausgabe), `assets/divi-vb.js` (Builder, reines JavaScript ohne Build über `window.divi` und `window.vendor`) |
 | `includes/class-mgd-ebook-shop.php` | Verkauf über WooCommerce: Produkt anlegen/verbinden, Datei schützen und zurückholen, Preis im Fenster, Käufer-Downloads zählen |
 | `includes/class-mgd-ebook-schema.php` | Google-Infos (schema.org Book als JSON-LD) |
@@ -35,6 +35,9 @@ Darum erscheinen EPUB-Dateien auch in der normalen Mediathek, und der Divi Edito
 ```bash
 php tests/epub-parser.php    # EPUB lesen
 php tests/kit-wiring.php     # Baukasten angeschlossen, alte Updater aus
+php tests/cover-save.php     # Cover speichern, auch mit Bild-Plugins
+php tests/title-downloads.php # Angaben, Anzeige, Zähler
+php tests/shelf.php          # Bücherregal
 php tests/schema.php         # Google-Infos + Divi-Modul-Beschreibung
 php tests/shop.php           # Verkauf: Preise, kostenlos/verkaufen
 ```
