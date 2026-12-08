@@ -79,7 +79,13 @@
 .mgd-ebook-admin__help li { margin-bottom: 8px; max-width: 80ch; }
 
 @media (max-width: 600px) {
-  .mgd-ebook-admin__grid { grid-template-columns: 1fr; }
+  /* Karten dürfen am Handy schmaler werden, sonst schiebt die Seite quer */
+  .mgd-ebook-admin__grid { grid-template-columns: minmax(0, 1fr); }
+  .mgd-ebook-admin__card, .mgd-ebook-admin__card-head > * { min-width: 0; }
+  .mgd-ebook-admin__card-head > * { overflow-wrap: anywhere; }  /* nur Titel-Block, sonst brechen Knöpfe */
+  .mgd-ebook-admin__actions { flex-wrap: wrap; gap: 8px; }
+  .mgd-ebook-admin__actions * { white-space: nowrap; }
+  .mgd-ebook-admin__sale { min-inline-size: 0; } /* Verkauf-Kasten */
 }
 
 /* Link-Knopf auf der Karte */
@@ -165,3 +171,8 @@ body.mgd-ebook-editing { overflow: hidden; }
 .mgd-ebook-admin input:focus, .mgd-ebook-admin select:focus, .mgd-ebook-admin textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
 .mgd-ebook-admin input[type="checkbox"], .mgd-ebook-admin input[type="radio"] { accent-color: var(--accent); }
 .mgd-ebook-admin a:not(.button) { color: var(--accent-text); }
+
+/* Datei-Feld nicht breiter als Karte */
+.mgd-ebook-admin__more input[type="file"] { max-width: 100%; }
+/*Beschriftung Link-Felder untereinander, Baukasten macht sonst flex */
+.mgd-ebook-admin div.mgd-ebook-admin__row label { display: block; }

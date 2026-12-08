@@ -1,5 +1,11 @@
 # Änderungen
 
+## [2.5.5] - 2026-12-08
+
+- eBook-Seite am schmalen Handy lässt sich nicht mehr zur Seite schieben.
+- Beschriftungen über den Link-Feldern stehen wieder in einer Zeile.
+- Anleitung auf den neuen Stand gebracht (Konto verbinden, Farben, Versionsnummern).
+
 ## [2.5.4] - 2026-12-08
 
 - Schritt-Nummern im dunklen Modus lesbar, Lizenz-Tabelle am Handy lesbar (Baukasten 1.22.8).
