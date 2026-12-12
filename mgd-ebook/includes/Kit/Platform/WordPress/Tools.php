@@ -340,6 +340,17 @@ final class Tools
                 AccountLink::handle();
             }
         });
+        // Kasten "MGD Tools" auf Dashboard > Aktualisierungen (Kit 1.23), nur der Besitzer zeichnet + antwortet
+        \add_action('core_upgrade_preamble', static function () use ($own): void {
+            if ($own()) {
+                UpdateBox::render();
+            }
+        });
+        \add_action('admin_post_' . UpdateBox::ACTION, static function () use ($own): void {
+            if ($own()) {
+                UpdateBox::handle();
+            }
+        });
         \add_action('rest_api_init', static function () use ($own): void {
             if ($own()) {
                 AccountLink::restRoute();

@@ -108,6 +108,8 @@ final class ToolsTexts
     public const ACC_PILL_CONNECTED = \Mgd\Ebook\Kit\Account\AccountTexts::PILL_CONNECTED;
     public const ACC_PILL_OPEN = \Mgd\Ebook\Kit\Account\AccountTexts::PILL_OPEN;
     public const ACC_PILL_NONE = \Mgd\Ebook\Kit\Account\AccountTexts::PILL_NONE;
+    public const ACC_NEED_KEY = \Mgd\Ebook\Kit\Account\AccountTexts::NEED_KEY;
+    public const ACC_PILL_WAIT = \Mgd\Ebook\Kit\Account\AccountTexts::PILL_WAIT;
     public const ACC_PILL_OFF = \Mgd\Ebook\Kit\Account\AccountTexts::PILL_OFF;
     public const ACC_LEAD_CONNECTED = \Mgd\Ebook\Kit\Account\AccountTexts::LEAD_CONNECTED;
     public const ACC_WAIT = \Mgd\Ebook\Kit\Account\AccountTexts::WAIT;
