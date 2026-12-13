@@ -1,5 +1,10 @@
 # Änderungen
 
+## [2.5.7] - 2026-12-13
+
+- Neues Design für MGD Tools: Das Menü hat jetzt Gruppen (Konto und Lizenz, Plugins, Weitere). Die Lizenz-Seite ist übersichtlicher.
+- "Pro buchen" erscheint nur noch, wenn du kein Pro hast. Mit Pro steht dort "Konto verwalten" (Baukasten 1.24.0).
+
 ## [2.5.6] - 2026-12-12
 
 - Neuer Kasten "MGD Tools" unter Dashboard > Aktualisierungen: nach MGD-Updates suchen und die Seite mit einem Klick im Lizenzsystem eintragen (Baukasten 1.23.0).
