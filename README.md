@@ -6,6 +6,11 @@ Ein Plugin von [Michael Gahn DESIGN](https://michael-gahn.de). Läuft mit WordPr
 
 ---
 
+## Neu in 2.5.8
+
+- Ist der Lizenzserver nicht erreichbar, bleibt Pro jetzt 7 Tage an. Danach läuft das Plugin mit den Free-Funktionen weiter.
+- Klarere Hinweise im Lizenzmenü.
+
 ## Neu in 2.5.7
 
 - MGD Tools hat ein neues Design: Das Menü ist in Gruppen aufgeteilt, die Lizenz-Seite ist übersichtlicher.
@@ -27,7 +32,7 @@ WordPress erlaubt normalerweise keine EPUB-Dateien. Dieses Plugin ändert das:
 
 ## Installieren (Schritt für Schritt)
 
-1. Lade die neueste ZIP-Datei herunter: [Releases](https://github.com/MichaelGahnDESIGN/MGD-eBook-WordPress/releases). Die Datei heißt zum Beispiel `mgd-ebook-2.5.7.zip` (die Zahl ändert sich mit jeder Version).
+1. Lade die neueste ZIP-Datei herunter: [Releases](https://github.com/MichaelGahnDESIGN/MGD-eBook-WordPress/releases). Die Datei heißt zum Beispiel `mgd-ebook-2.5.8.zip` (die Zahl ändert sich mit jeder Version).
 2. Öffne in WordPress: **Plugins → Installieren → Plugin hochladen**.
 3. Wähle die ZIP-Datei aus und klicke auf **Jetzt installieren**.
 4. Klicke auf **Plugin aktivieren**.
