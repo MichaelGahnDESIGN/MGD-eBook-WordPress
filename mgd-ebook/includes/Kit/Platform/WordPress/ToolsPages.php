@@ -25,6 +25,10 @@ final class ToolsPages
         // immer da: ohne Pro-Plugin freundlicher Satz statt "nicht berechtigt" (Befund share)
         \add_submenu_page(Tools::PARENT, ToolsTexts::LICENSE, ToolsTexts::LICENSE, 'manage_options', Tools::PAGE_LICENSE, static fn () => self::license($owner));
         \add_submenu_page(Tools::PARENT, ToolsTexts::SETTINGS_PAGE, ToolsTexts::SETTINGS_PAGE, 'manage_options', Tools::PAGE_SETTINGS, [ToolsSettings::class, 'page']);
+        // Konfiguration nur, wenn ein Plugin die Sicherung eingeschaltet hat
+        if (ConfigPage::entries() !== []) {
+            \add_submenu_page(Tools::PARENT, \Mgd\Ebook\Kit\Config\ConfigTexts::MENU, \Mgd\Ebook\Kit\Config\ConfigTexts::MENU, ConfigPage::CAP, Tools::PAGE_CONFIG, [ConfigPage::class, 'page']);
+        }
         if (Tools::local($owner) !== null) {
             \add_submenu_page(Tools::PARENT, ToolsTexts::CATALOG, ToolsTexts::CATALOG, 'manage_options', Tools::PAGE_CATALOG, static fn () => self::catalog($owner));
         }
@@ -76,7 +80,11 @@ final class ToolsPages
             $nonce = static fn (string $a): string => (string) \wp_create_nonce($a);
             $rows = [...self::rows($fresh, $lic, $nonce), ...self::inactiveRows(Tools::owner(), $nonce)];
             $at = $lic->enabled() ? $lic->checkedAt() : 0;
-            $account = AccountCard::html(AccountLink::status($fresh), (string) \wp_nonce_field(AccountLink::ACTION, AccountLink::NONCE, true, false), (string) \admin_url('admin-post.php'));
+            $account = AccountCard::html(AccountLink::status($fresh), (string) \wp_nonce_field(AccountLink::ACTION, AccountLink::NONCE, true, false), (string) \admin_url('admin-post.php'), [
+                'ajax' => (string) \admin_url('admin-ajax.php'),
+                'nonce' => (string) \wp_create_nonce(AccountLink::STATE_AJAX),
+                'flash' => is_string($_GET['mgd_acc'] ?? null) ? (string) $_GET['mgd_acc'] : '',
+            ]);
             echo ToolsView::overview($rows, (string) \wp_nonce_field(Tools::CHECK_ACTION, Tools::NONCE, true, false), $msg, $installs, $at > 0 ? (string) \wp_date('d.m.Y H:i', $at) : '', $installAll, $account);
         } catch (\Throwable) {
             echo PageFrame::error();

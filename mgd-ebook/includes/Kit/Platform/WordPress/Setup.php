@@ -52,6 +52,8 @@ final class Setup
             $url = $settingsUrl !== '' ? $settingsUrl : self::dashboardUrl($product);
             // Installieren bei Weitere Plugins schon beim Laden anmelden, admin-post.php baut keine Admin-Seite auf
             self::catalogAuto($product, $platform, $url);
+            // Manipulationsschutz für Themes + Gratis-Plugins (Kit 1.32), nur Hinweis + Mail
+            DailyCron::free($product, $platform, $version, $pluginFile);
 
             return InstallBoot::start($pluginFile, $product, $platform, $version, $url);
         } catch (\Throwable) {
@@ -261,6 +263,19 @@ final class Setup
     }
 
     /**
+     * Konfiguration sichern (Export, Import, Snapshots) einschalten, Kit 1.26. Braucht config/optionen.json im Plugin
+     * $optionName = WP-Option mit den Einstellungen. $allows fn(string): bool für Pro, $sanitize fn(array): ?array
+     */
+    public static function config(string $product, string $name, string $platform, string $version, string $catalogFile, string $optionName, ?\Closure $allows = null, ?\Closure $sanitize = null): bool
+    {
+        try {
+            return ConfigPage::register($product, $name, $platform, $version, $catalogFile, $optionName, $allows, $sanitize);
+        } catch (\Throwable) {
+            return false;
+        }
+    }
+
+    /**
      * assets/icon-128x128.png + icon-256x256.png im Plugin (aus dem Katalog), nur wenn die Datei da ist
      * @return array<string,string>
      */
@@ -378,6 +393,12 @@ final class Setup
         $id = str_replace('-', '_', $product);
         foreach (['mgd_install_', 'mgd_kit_cleanup_', 'mgd_kit_rec_', 'mgd_kit_lic_', 'mgd_kit_upd_ok_', 'mgd_kit_upd_fail_', 'mgd_kit_ver_'] as $p) {
             \delete_option($p . $id);
+        }
+        foreach (['', '__1', '__2'] as $n) {
+            \delete_option(DailyCron::STATE_OPT_PREFIX . $id . $n);
+        }
+        if (function_exists('wp_clear_scheduled_hook')) {
+            \wp_clear_scheduled_hook(DailyCron::HOOK_PREFIX . $id);
         }
         \delete_site_transient('mgd_kit_upd_' . $id);
         \delete_transient(InstallBoot::flag($product));
