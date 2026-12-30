@@ -3,7 +3,7 @@
 ## Wo finde ich was?
 
 - **MGD Tools → eBook:** Hochladen und Verwalten der EPUB-Dateien. Alle MGD-Plugins hängen unter dem gemeinsamen Menüpunkt **MGD Tools**. Die Seite behält ihre Adresse `admin.php?page=mgd-ebook`, alte Lesezeichen gehen weiter.
-- **MGD Tools → Übersicht und Updates** (nur für Administratoren): alle MGD-Plugins mit Version und Update-Stand, dazu der Schalter **Installation bei Michael Gahn DESIGN melden**.
+- **MGD Tools → Übersicht und Updates** (nur für Administratoren): alle MGD-Plugins mit Version und Update-Stand, dazu der Schalter **Automatische Updates**.
 - **MGD Tools → Weitere Plugins:** die Liste mit Bildern, Kategorien, Suche und Filtern.
 - **MGD Tools → Lizenz:** ein Schlüssel für alle MGD-Plugins. MGD eBook braucht heute keine Lizenz.
 - **Dashboard → Aktualisierungen:** Hier zeigt WordPress das Update an, wie bei jedem anderen Plugin.
@@ -19,9 +19,9 @@ Wie eine neue Version entsteht, steht in [RELEASE.md](RELEASE.md).
 
 Die Update-Prüfung schickt die Adresse (IP) des Servers an theme.michael-gahn.de und GitHub.
 
-## Installation melden (Free-Lizenz)
+## Automatische Updates (Free-Lizenz)
 
-Meldet sich höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID). Abschaltbar in den Einstellungen.
+Automatische Updates sind ab Werk aus. Nur wenn du sie einschaltest, meldet sich das Plugin höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID).
 
 - Ab Werk ist der Schalter an. Ausschalten: **MGD Tools → Übersicht und Updates** öffnen, den Haken entfernen, **Speichern**. Der Eintrag auf theme.michael-gahn.de wird dann gelöscht.
 - Wenn du das Plugin **löschst** (nicht nur deaktivierst), meldet es sich bei theme.michael-gahn.de ab. Der Eintrag wird gelöscht. Deine eBooks bleiben in der Mediathek.

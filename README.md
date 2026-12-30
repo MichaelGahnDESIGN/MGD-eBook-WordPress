@@ -177,8 +177,8 @@ In der Liste auf **Löschen** klicken und die Rückfrage bestätigen. Die Datei 
 
 ## Datenschutz
 
-- Meldet sich höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID). Abschaltbar in den Einstellungen.
-- So schaltest du das ab: Menü **MGD Tools → Übersicht und Updates** öffnen, den Haken bei „Installation bei Michael Gahn DESIGN melden“ entfernen und **Speichern** klicken. Der Eintrag auf theme.michael-gahn.de wird dann gelöscht. Das Plugin funktioniert genauso weiter.
+- Automatische Updates sind ab Werk aus. Nur wenn du sie einschaltest, meldet sich das Plugin höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID).
+- So schaltest du das ab: Menü **MGD Tools → Übersicht und Updates** öffnen, den Haken bei „Automatische Updates“ entfernen und **Speichern** klicken. Der Eintrag auf theme.michael-gahn.de wird dann gelöscht. Das Plugin funktioniert genauso weiter.
 - Den Schalter sehen nur Administratoren.
 - Für Updates und die Liste „Weitere Plugins“ fragt WordPress bei theme.michael-gahn.de und GitHub an. Dabei sehen die Server die Adresse (IP) deines Servers.
 - Beim Löschen des Plugins wird nur der Melde-Status entfernt. Deine eBooks bleiben in der Mediathek.
@@ -202,7 +202,7 @@ Du kannst deine Website mit deinem Konto auf theme.michael-gahn.de verbinden. Da
 2. In der Karte **Konto** auf den Knopf zum Verbinden klicken. Es öffnet sich ein neuer Tab.
 3. Dort anmelden und die Verbindung bestätigen.
 
-Den Knopf gibt es erst, wenn „Installation melden“ eingeschaltet ist und sich die Website einmal gemeldet hat. Trennen kannst du die Verbindung in derselben Karte.
+Den Knopf gibt es erst, wenn „Automatische Updates“ eingeschaltet ist und sich die Website einmal gemeldet hat. Trennen kannst du die Verbindung in derselben Karte.
 
 ## Weitere Plugins
 
